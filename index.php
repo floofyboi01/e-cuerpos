@@ -373,7 +373,3 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
 </table>
 </body>
 </html>
-  PetaboxLoader3.resolve: 276.79 (2)
-  load_resource: 184.869
-  nav: 0.28 (6)
--->
