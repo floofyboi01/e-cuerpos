@@ -27,7 +27,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
         <tr> 
           <td bgcolor="448EA9"><table width="432" height="19" border="0" cellpadding="0" cellspacing="1">
               <tr> 
-                <td height="20" bgcolor="#FFFFFF"><a href="http://www.alifex.org/" target="_blank"><img src="img/1.jpg" border="0"></a></td>
+                <td height="20" bgcolor="#FFFFFF"><a href="http://www.alifex.org/" target="_blank"><img src="img/ali.jpg" border="0"></a></td>
               </tr>
             </table></td>
         </tr>
