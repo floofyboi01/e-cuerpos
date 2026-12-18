@@ -19,7 +19,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
     <td> 
        <table width="800" border="0" cellspacing="0" cellpadding="0">
   <tr> 
-    <td width="296" background="img/fundo_top.gif"><a href="https://web.archive.org/web/20060821214648/http://e-cuerpos.com/espa"><img src="img/logo.gif" width="296" height="129" border="0"></a></td>
+    <td width="296" background="img/fundo_top.gif"><a href="https://e-cuerpos.com/"><img src="img/logo.gif" width="296" height="129" border="0"></a></td>
     <td width="504" background="img/fundo_top.gif"><table width="432" border="0" align="center" cellpadding="0" cellspacing="0">
         <tr> 
           <td><div align="right"><img src="img/bandeiras.gif" width="100" height="29" border="0" usemap="#Map"></div></td>
@@ -37,13 +37,13 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
     <td height="46" colspan="2" background="img/fundo.gif"><div align="center"> 
         <table width="100%" border="0" cellspacing="0" cellpadding="0">
           <tr> 
-            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/company.php"><img src="img/companhia.gif" border="0"></a></div></td>
-            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/produto.php"><img src="img/produto.gif" border="0"></a></div></td>
+            <td width="100"><div align="center"><a href="company.php"><img src="img/companhia.gif" border="0"></a></div></td>
+            <td width="100"><div align="center"><a href="produto.php"><img src="img/produto.gif" border="0"></a></div></td>
             <td width="100"> <div align="center"></div>
-              <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/contimments.php"><img src="img/valores.gif" border="0"></a></div></td>
-            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/invest.php"><img src="img/relacao.gif" border="0"></a></div></td>
-            <td width="100"> <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/faq.php"><img src="img/faq.gif" border="0"></a></div></td>
-            <td width="100" valign="middle"> <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/contact.php"><img src="img/carta.jpg" border="0"></a></div></td>
+              <div align="center"><a href="contimments.php"><img src="img/valores.gif" border="0"></a></div></td>
+            <td width="100"><div align="center"><a href="invest.php"><img src="img/relacao.gif" border="0"></a></div></td>
+            <td width="100"> <div align="center"><a href="faq.php"><img src="img/faq.gif" border="0"></a></div></td>
+            <td width="100" valign="middle"> <div align="center"><a href="contact.php"><img src="img/carta.jpg" border="0"></a></div></td>
           </tr>
         </table>
       </div></td>
@@ -57,7 +57,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
     </td>
   </tr>
   <tr>
-    <td><a href="produtos.php?sub=2&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203"><img src="img/top_home.jpg" border="0"></a></td>
+    <td><a href="produtos.php"><img src="img/top_home.jpg" border="0"></a></td>
   </tr>
 </table>
 <table width="800" border="0" cellspacing="0" cellpadding="0">
@@ -73,7 +73,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
                     <tr> 
                       <td width="27"> <div align="center"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu/carro.jpg" width="19" height="17"></div></td>
                       <td width="1"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/fixos/div_bt.gif" width="1" height="16"></td>
-                      <td width="96"><div align="center"><a class="menulink" href="carrinho.php?PHPSESSID=6d973d11dd187f3c661d719b9cabe203"><strong>Mi carrito</strong></a></div></td>
+                      <td width="96"><div align="center"><a class="menulink" href="carrinho.php"><strong>Mi carrito</strong></a></div></td>
                     </tr>
                   </table></td>
               </tr>
@@ -95,7 +95,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
               <tr> 
                 <td background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu/bt.gif"><table width="124" border="0" align="center" cellpadding="0" cellspacing="0" class="v11g">
                     <tr> 
-                      <td> <div align="center"><a class="menulink" href="carrinho.php?PHPSESSID=6d973d11dd187f3c661d719b9cabe203"><strong>Inciar el pago</strong></a></div></td>
+                      <td> <div align="center"><a class="menulink" href="carrinho.php"><strong>Inciar el pago</strong></a></div></td>
                     </tr>
                   </table></td>
               </tr>
@@ -104,7 +104,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
       </table></td>
   </tr>
   <tr> 
-    <td valign="top" background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu/fundo.jpg"> <table width="95%" border="0" align="center" cellpadding="0" cellspacing="0" class="v11g">
+    <td valign="top" background="img/fundo.jpg"> <table width="95%" border="0" align="center" cellpadding="0" cellspacing="0" class="v11g">
         <tr> 
           <td height="17">&nbsp;</td>
         </tr>
@@ -178,7 +178,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
         <tr> 
           <td height="20" colspan="2" valign="top"> 
             <div align="center"> 
-<a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/produtos.php?sub=4"><img src="img/2.jpg" border="0"></a>            </div></td>
+<a href="produtos.php"><img src="img/2.jpg" border="0"></a>            </div></td>
         </tr>
         <tr> 
           <td width="43%">&nbsp;</td>
@@ -209,7 +209,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
                             </tr>
                             <tr> 
                               <td width="18" height="20"><div align="center"><img src="img/marcador2.jpg" width="12" height="13"></div></td>
-                              <td width="112" class="v11r"><a href="produtos.php?sub=20&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203" class="link_rodape">Consultar 
+                              <td width="112" class="v11r"><a href="produtos.php" class="link_rodape">Consultar 
                                 producto</a></td>
                             </tr>
                             <tr> 
@@ -230,7 +230,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
                       <tr> 
                         <td height="85" bgcolor="#FFFFFF">
 <div align="center"> 
-                                                        <a href="produtos.php?sub=4&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203"><img src="img/4.jpg" width="142" height="87" border="0"></a></div></td>
+                                                        <a href="produtos.php"><img src="img/4.jpg" width="142" height="87" border="0"></a></div></td>
                       </tr>
                       <tr> 
                         <td height="140" valign="top" bgcolor="#FFFFFF"> <table width="130" border="0" align="center" cellpadding="0" cellspacing="0" class="v11g">
@@ -245,8 +245,8 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
                             </tr>
                             <tr> 
                               <td width="18" height="20"><div align="center"><img src="img/marcador2.jpg" width="12" height="13"></div></td>
-                              <td width="112" class="v11r"><a href="produtos.php?sub=4&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203" class="link_rodape">Consultar 
-                                productohelpme</a></td>
+                              <td width="112" class="v11r"><a href="produtos.php" class="link_rodape">Consultar 
+                                producto</a></td>
                             </tr>
                             <tr> 
                               <td height="20"><div align="center"><img src="img/marcador2.jpg" width="12" height="13"></div></td>
@@ -266,7 +266,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
                       <tr> 
                         <td height="85" bgcolor="#FFFFFF">
 <div align="center"> 
-                                                        <a href="produtos.php?sub=21&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203"><img src="img/21.jpg" width="142" height="87" border="0"></a></div></td>
+                                                        <a href="produtos.php"><img src="img/21.jpg" width="142" height="87" border="0"></a></div></td>
                       </tr>
                       <tr> 
                         <td height="140" valign="top" bgcolor="#FFFFFF"> <table width="130" border="0" align="center" cellpadding="0" cellspacing="0" class="v11g">
@@ -281,7 +281,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
                             </tr>
                             <tr> 
                               <td width="18" height="20"><div align="center"><img src="img/marcador2.jpg" width="12" height="13"></div></td>
-                              <td width="112" class="v11r"><a href="produtos.php?sub=21&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203" class="link_rodape">Consultar 
+                              <td width="112" class="v11r"><a href="produtos.php" class="link_rodape">Consultar 
                                 producto</a></td>
                             </tr>
                             <tr> 
@@ -299,32 +299,32 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
         <tr> 
                 </table>
     </td>
-    <td width="144" valign="top" background="/web/20060821214648im_/http://www.e-cuerpos.com/_img/lateral/fundo.gif">
+    <td width="144" valign="top" background="img/fundo.gif">
       <table width="100%" border="0" cellpadding="0" cellspacing="0" class="v11g">
   <tr> 
-    <td background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/lateral/fundo.gif"> <div align="center"></div>
+    <td background="img/fundo.gif"> <div align="center"></div>
       <div align="center">
         <table width="108" height="108" border="0" align="center" cellpadding="0" cellspacing="11">
           <tr> 
             <td>
 <table width="108" height="108" border="0" align="center" cellpadding="0" cellspacing="5" class="v11g">
   <tr> 
-    <td> <div align="center"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/testemunhos/2.jpg" width="120"></div></td>
+    <td> <div align="center"><img src="img/2.jpg" width="120"></div></td>
   </tr>
   <tr> 
     <td><div align="right"><strong>&#8221;Servicio impecable. Con env&iacute;o 
         r&aacute;pido y eficiente. Muy bien, e-Cuerpos.&#8221;</strong></div></td>
   </tr>
   <tr> 
-    <td height="1" valign="bottom"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/fixos/linha_preta.gif" width="120" height="1"></td>
+    <td height="1" valign="bottom"><img src="img/linha_preta.gif" width="120" height="1"></td>
   </tr>
   <tr> 
     <td height="35" valign="bottom"> <div align="right"><strong>Joel, CT Surgeon<br>
-        </strong><font size="1"><a href="https://web.archive.org/web/20060821214648/http://www.c1d1t1.com/">www.c1d1t1.com</a></font><br>
+        </strong><font size="1"><a href="http://www.c1d1t1.com/">www.c1d1t1.com</a></font><br>
       </div></td>
   </tr>
   <tr> 
-    <td height="2" valign="bottom"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/fixos/linha_preta.gif" width="120" height="1"></td>
+    <td height="2" valign="bottom"><img src="img/linha_preta.gif" width="120" height="1"></td>
   </tr>
 </table>
             </td>
@@ -333,11 +333,11 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
       </div></td>
   </tr>
   <tr> 
-    <td height="15" background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/lateral/fundo.gif"> 
+    <td height="15" background="img/fundo.gif"> 
       <div align="center"></div></td>
   </tr>
   <tr> 
-    <td height="130" background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/lateral/fundo.gif">&nbsp;</td>
+    <td height="130" background="img/fundo.gif">&nbsp;</td>
   </tr>
 </table>
     </td>
@@ -346,7 +346,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
     <td colspan="3"> <div align="center">
         <table width="800" border="0" cellspacing="0" cellpadding="0">
   <tr> 
-    <td width="800" height="1"> <div align="center"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/fixos/linha_preta.gif" width="700" height="1"></div></td>
+    <td width="800" height="1"> <div align="center"><img src="img/linha_preta.gif" width="700" height="1"></div></td>
   </tr>
   <tr> 
     <td height="1"><table width="700" border="0" align="center" cellpadding="0" cellspacing="0" class="rodape">
@@ -355,12 +355,12 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
               Prohibido el uso comercial. Precios e ofertas puedem alterarse.</div></td>
         </tr>
         <tr> 
-          <td height="25"><div align="center"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/fixos/verising.jpg" width="95" height="42"></div></td>
+          <td height="25"><div align="center"><img src="img/verising.jpg" width="95" height="42"></div></td>
         </tr>
         <tr> 
-          <td height="25"><div align="center"><a href="condicoes.php?PHPSESSID=6d973d11dd187f3c661d719b9cabe203" class="link_rodape">Condiciones 
-              de Uso</a> | <a href="legal.php?PHPSESSID=6d973d11dd187f3c661d719b9cabe203" class="link_rodape">Avisos Legales</a> 
-              | <a href="privacy.php?PHPSESSID=6d973d11dd187f3c661d719b9cabe203" class="link_rodape">Politica de Privacidad</a><br>
+          <td height="25"><div align="center"><a href="condicoes.php" class="link_rodape">Condiciones 
+              de Uso</a> | <a href="legal.php" class="link_rodape">Avisos Legales</a> 
+              | <a href="privacy.php" class="link_rodape">Politica de Privacidad</a><br>
               All rights reserved to E-Cuerpos International Corporation - 2005 
               - 2006.<br>
             </div></td>
