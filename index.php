@@ -38,7 +38,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
         <table width="100%" border="0" cellspacing="0" cellpadding="0">
           <tr> 
             <td width="100"><div align="center"><a href="company.php"><img src="img/companhia.gif" border="0"></a></div></td>
-            <td width="100"><div align="center"><a href="produto.php"><img src="img/produto.gif" border="0"></a></div></td>
+            <td width="100"><div align="center"><a href="produto.php"><img src="img/legad.gif" border="0"></a></div></td>
             <td width="100"> <div align="center"></div>
               <div align="center"><a href="contimments.php"><img src="img/valores.gif" border="0"></a></div></td>
             <td width="100"><div align="center"><a href="invest.php"><img src="img/relacao.gif" border="0"></a></div></td>
@@ -69,7 +69,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
         <tr> 
           <td><table width="142" height="33" border="0" align="center" cellpadding="0" cellspacing="1">
               <tr> 
-                <td background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu/bt.gif"><table width="130" border="0" align="center" cellpadding="0" cellspacing="0" class="v11g">
+                <td background="img/bt.gif"><table width="130" border="0" align="center" cellpadding="0" cellspacing="0" class="v11g">
                     <tr> 
                       <td width="27"> <div align="center"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu/carro.jpg" width="19" height="17"></div></td>
                       <td width="1"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/fixos/div_bt.gif" width="1" height="16"></td>
