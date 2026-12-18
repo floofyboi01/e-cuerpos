@@ -19,31 +19,31 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
     <td> 
        <table width="800" border="0" cellspacing="0" cellpadding="0">
   <tr> 
-    <td width="296" background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/topo_por/fundo_top.gif"><a href="https://web.archive.org/web/20060821214648/http://e-cuerpos.com/espa"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/topo_por/logo.gif" width="296" height="129" border="0"></a></td>
-    <td width="504" background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/topo_por/fundo_top.gif"><table width="432" border="0" align="center" cellpadding="0" cellspacing="0">
+    <td width="296" background="img/fundo_top.gif"><a href="https://web.archive.org/web/20060821214648/http://e-cuerpos.com/espa"><img src="img/logo.gif" width="296" height="129" border="0"></a></td>
+    <td width="504" background="img/fundo_top.gif"><table width="432" border="0" align="center" cellpadding="0" cellspacing="0">
         <tr> 
-          <td><div align="right"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/topo_por/bandeiras.gif" width="100" height="29" border="0" usemap="#Map"></div></td>
+          <td><div align="right"><img src="img/bandeiras.gif" width="100" height="29" border="0" usemap="#Map"></div></td>
         </tr>
         <tr> 
           <td bgcolor="448EA9"><table width="432" height="19" border="0" cellpadding="0" cellspacing="1">
               <tr> 
-                <td height="20" bgcolor="#FFFFFF"><a href="https://web.archive.org/web/20060821214648/http://www.alifex.org/" target="_blank"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/banners/1.jpg" border="0"></a></td>
+                <td height="20" bgcolor="#FFFFFF"><a href="http://www.alifex.org/" target="_blank"><img src="img/1.jpg" border="0"></a></td>
               </tr>
             </table></td>
         </tr>
       </table></td>
   </tr>
   <tr> 
-    <td height="46" colspan="2" background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/topo_por/fundo.gif"><div align="center"> 
+    <td height="46" colspan="2" background="img/fundo.gif"><div align="center"> 
         <table width="100%" border="0" cellspacing="0" cellpadding="0">
           <tr> 
-            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/company.php"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu_e/companhia.gif" border="0"></a></div></td>
-            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/produto.php"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu_e/produto.gif" border="0"></a></div></td>
+            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/company.php"><img src="img/companhia.gif" border="0"></a></div></td>
+            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/produto.php"><img src="img/produto.gif" border="0"></a></div></td>
             <td width="100"> <div align="center"></div>
-              <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/contimments.php"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu_e/valores.gif" border="0"></a></div></td>
-            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/invest.php"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu_e/relacao.gif" border="0"></a></div></td>
-            <td width="100"> <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/faq.php"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu_e/faq.gif" border="0"></a></div></td>
-            <td width="100" valign="middle"> <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/contact.php"><img src="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/carta.jpg" border="0"></a></div></td>
+              <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/contimments.php"><img src="img/valores.gif" border="0"></a></div></td>
+            <td width="100"><div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/invest.php"><img src="img/relacao.gif" border="0"></a></div></td>
+            <td width="100"> <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/faq.php"><img src="img/faq.gif" border="0"></a></div></td>
+            <td width="100" valign="middle"> <div align="center"><a href="https://web.archive.org/web/20060821214648/http://www.e-cuerpos.com/espa/contact.php"><img src="img/carta.jpg" border="0"></a></div></td>
           </tr>
         </table>
       </div></td>
@@ -57,7 +57,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
     </td>
   </tr>
   <tr>
-    <td><a href="produtos.php?sub=2&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203"><img src="/web/20060821214648im_/http://www.e-cuerpos.com/_img/top_home.jpg" border="0"></a></td>
+    <td><a href="produtos.php?sub=2&amp;PHPSESSID=6d973d11dd187f3c661d719b9cabe203"><img src="img/top_home.jpg" border="0"></a></td>
   </tr>
 </table>
 <table width="800" border="0" cellspacing="0" cellpadding="0">
@@ -65,7 +65,7 @@ window.open(Foto,"","resizable=no,toolbar=no,status=no,menubar=no,scrollbars=no,
     <td width="184" valign="top">
       <table width="184" border="0" cellspacing="0" cellpadding="0">
   <tr> 
-    <td height="100" background="https://web.archive.org/web/20060821214648im_/http://www.e-cuerpos.com/_img/menu/fundo.gif"> <table width="100%" border="0" cellspacing="1" cellpadding="0">
+    <td height="100" background="img/fundo.gif"> <table width="100%" border="0" cellspacing="1" cellpadding="0">
         <tr> 
           <td><table width="142" height="33" border="0" align="center" cellpadding="0" cellspacing="1">
               <tr> 
